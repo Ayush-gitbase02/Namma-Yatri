@@ -29,7 +29,7 @@ Some of their application features which I noticed were:
   >SQL Report Link -> https://github.com/Garvvvg/Namma-Yatri/blob/main/SQL%20Files/Data_Entry.sql
 - I created the database on MySQL and defined a schema structure to explain how the company might receive and collect data for each customer and driver through their app.
 
-![Database_Schema](https://github.com/Garvvvg/Namma-Yatri/blob/main/Imp%20images/Database_schema.png)
+![Database_Schema](https://github.com/Ayush-gitbase02/Namma-Yatri/blob/main/Imp%20images/Database_schema.png)
 
 - I analysed the data collected and extracted various KPIs and trends in the data. The analysis can be found in the following SQL report:
   >SQL Report Link -> https://github.com/Garvvvg/Namma-Yatri/blob/main/SQL%20Files/Data_Exploration.sql
@@ -38,17 +38,17 @@ Some of their application features which I noticed were:
 
 ## Overall Analytics Report
 
-![Analyst_Report](https://github.com/Garvvvg/Namma-Yatri/blob/main/Imp%20images/%231.png)
+![Analyst_Report](https://github.com/Ayush-gitbase02/Namma-Yatri/blob/main/Imp%20images/%231.png)
 
 
 ## Trip Details Report
 
-![Employee_Details](https://github.com/Garvvvg/Namma-Yatri/blob/main/Imp%20images/%232.png)
+![Employee_Details](https://github.com/Ayush-gitbase02/Namma-Yatri/blob/main/Imp%20images/%232.png)
 
 
 ## Data Model
 
-![Data_Model](https://github.com/Garvvvg/Namma-Yatri/blob/main/Imp%20images/%233.png)
+![Data_Model](https://github.com/Ayush-gitbase02/Namma-Yatri/blob/main/Imp%20images/%233.png)
 
 
 ## License
